@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMBER — Contemporary Flame-Kissed Cuisine</title>
+  <meta name="description" content="EMBER is a premium fine-dining restaurant specializing in flame-kissed, wood-fired cuisine. Experience the art of fire and flavor in an intimate, luxurious setting.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🔥</text></svg>">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="page-loader">
+    <div class="page-loader__logo">EMBER</div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+            <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+          </svg>
+        </span>
+        EMBER
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link navbar__link--active">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="about.html" class="navbar__link">About</a>
+        <a href="reservation.html" class="navbar__link">Reservations</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a href="reservation.html" class="btn btn--primary navbar__cta">Book a Table</a>
+      </div>
+      <div class="navbar__toggle" id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="images/hero-dish.png" alt="Flame-kissed wagyu beef" loading="eager">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__glow"></div>
+    <canvas class="hero__particles" id="ember-particles"></canvas>
+
+    <div class="hero__content">
+      <div class="hero__label label">
+        Contemporary Flame-Kissed Cuisine
+      </div>
+      <h1 class="hero__title">
+        <span>Where Fire</span>
+        <span>Meets <span class="highlight">Flavor</span></span>
+      </h1>
+      <p class="hero__description">
+        An intimate dining experience crafted over open flame. Every dish tells the story of wood, smoke, and the art of fire.
+      </p>
+      <div class="hero__actions">
+        <a href="menu.html" class="btn btn--primary">Explore Menu</a>
+        <a href="reservation.html" class="btn btn--outline">Reserve a Table</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-indicator">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED DISHES ========== -->
+  <section class="section featured" id="featured">
+    <div class="container">
+      <div class="featured__header reveal">
+        <p class="label">Curated Selection</p>
+        <h2>Signature Dishes</h2>
+        <p class="subtitle">Crafted with fire, served with passion</p>
+      </div>
+
+      <div class="featured__grid">
+        <!-- Dish 1 -->
+        <div class="dish-card reveal reveal-delay-1" id="dish-scallops">
+          <div class="dish-card__image">
+            <img src="images/featured-dishes.png" alt="Seared Scallops" loading="lazy">
+          </div>
+          <div class="dish-card__content">
+            <p class="dish-card__category">Starter</p>
+            <h3 class="dish-card__name">Flame-Seared Scallops</h3>
+            <p class="dish-card__desc">Hokkaido scallops kissed by charcoal flame, citrus beurre blanc, caviar pearls</p>
+            <span class="dish-card__price">$42</span>
+          </div>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="dish-card reveal reveal-delay-2" id="dish-wagyu">
+          <div class="dish-card__image">
+            <img src="images/gallery-fire.png" alt="A5 Wagyu" loading="lazy">
+          </div>
+          <div class="dish-card__content">
+            <p class="dish-card__category">Main Course</p>
+            <h3 class="dish-card__name">A5 Wagyu Ribeye</h3>
+            <p class="dish-card__desc">Wood-fired Japanese wagyu, truffle jus, smoked bone marrow butter</p>
+            <span class="dish-card__price">$128</span>
+          </div>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="dish-card reveal reveal-delay-3" id="dish-chocolate">
+          <div class="dish-card__image">
+            <img src="images/dessert-dish.png" alt="Chocolate Sphere" loading="lazy">
+          </div>
+          <div class="dish-card__content">
+            <p class="dish-card__category">Dessert</p>
+            <h3 class="dish-card__name">Ember Chocolate Sphere</h3>
+            <p class="dish-card__desc">Valrhona dark chocolate, salted caramel, gold leaf, smoked vanilla ice cream</p>
+            <span class="dish-card__price">$28</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT TEASER ========== -->
+  <section class="section about-teaser" id="about-teaser">
+    <div class="about-teaser__glow"></div>
+    <div class="container">
+      <div class="about-teaser__grid">
+        <div class="about-teaser__image reveal reveal--left">
+          <img src="images/restaurant-interior.png" alt="EMBER restaurant interior">
+        </div>
+        <div class="about-teaser__content reveal reveal--right">
+          <p class="label">Our Philosophy</p>
+          <h2>Born From <span class="text-gradient">Fire</span></h2>
+          <p>
+            At EMBER, we believe that the most primal cooking method — fire — produces the most extraordinary flavors. Our kitchen centers around a custom-built, 12-foot wood-burning hearth imported from Tuscany.
+          </p>
+          <p>
+            Every ingredient is locally sourced, every technique time-honored, and every dish is a testament to the transformative power of open flame.
+          </p>
+          <a href="about.html" class="btn btn--ghost">
+            Discover Our Story <span class="btn__arrow">→</span>
+          </a>
+          <div class="about-teaser__stats">
+            <div class="stat">
+              <div class="stat__number" data-count="15" data-suffix="+">15+</div>
+              <div class="stat__label">Years of Excellence</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" data-count="3" data-suffix="">3</div>
+              <div class="stat__label">Michelin Stars</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" data-count="50" data-suffix="K+">50K+</div>
+              <div class="stat__label">Guests Served</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials__header reveal">
+        <p class="label">Guest Experiences</p>
+        <h2>Words of Praise</h2>
+      </div>
+
+      <div class="testimonial-slider reveal">
+        <div class="testimonial active" id="testimonial-1">
+          <div class="testimonial__stars">★ ★ ★ ★ ★</div>
+          <p class="testimonial__quote">
+            "An absolute revelation. The wagyu cooked over wood fire was the single greatest dish I have ever experienced. EMBER is not just a restaurant — it's a journey."
+          </p>
+          <p class="testimonial__author">— Alexandra Whitmore, Food & Wine Magazine</p>
+        </div>
+
+        <div class="testimonial" id="testimonial-2">
+          <div class="testimonial__stars">★ ★ ★ ★ ★</div>
+          <p class="testimonial__quote">
+            "Dining at EMBER feels like witnessing art being created. The flames, the aromas, the precision — Chef Haruki has created something truly magical here."
+          </p>
+          <p class="testimonial__author">— James Thornton, The New York Times</p>
+        </div>
+
+        <div class="testimonial" id="testimonial-3">
+          <div class="testimonial__stars">★ ★ ★ ★ ★</div>
+          <p class="testimonial__quote">
+            "From the first amuse-bouche to the final ember-smoked dessert, every moment was extraordinary. This is fine dining redefined through the lens of fire."
+          </p>
+          <p class="testimonial__author">— Sofia Chen, Michelin Guide</p>
+        </div>
+
+        <div class="testimonial-dots">
+          <span class="testimonial-dot active" data-index="0"></span>
+          <span class="testimonial-dot" data-index="1"></span>
+          <span class="testimonial-dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section" id="cta">
+    <div class="container cta-section__content reveal">
+      <p class="label" style="margin-bottom: var(--space-md);">Private Dining</p>
+      <h2>Reserve Your <span class="text-gradient">Experience</span></h2>
+      <p class="subtitle" style="max-width: 500px; margin: 0 auto;">
+        Join us for an evening of fire, flavor, and unforgettable moments
+      </p>
+      <div style="margin-top: var(--space-2xl);">
+        <a href="reservation.html" class="btn btn--primary">Book a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">
+            <span class="navbar__logo-icon">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+                <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+              </svg>
+            </span>
+            EMBER
+          </a>
+          <p>Contemporary flame-kissed cuisine in an intimate, luxurious setting. Where fire meets flavor.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">FB</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">TW</a>
+            <a href="#" class="footer__social-link" aria-label="TripAdvisor">TA</a>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Navigate</h4>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Home</a>
+            <a href="menu.html" class="footer__link">Menu</a>
+            <a href="about.html" class="footer__link">Our Story</a>
+            <a href="reservation.html" class="footer__link">Reservations</a>
+            <a href="contact.html" class="footer__link">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Hours</h4>
+          <div class="footer__links">
+            <span class="footer__link">Mon – Fri: 5PM – 11PM</span>
+            <span class="footer__link">Saturday: 4PM – 12AM</span>
+            <span class="footer__link">Sunday: 4PM – 10PM</span>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <span class="footer__link">42 Hearthstone Lane</span>
+            <span class="footer__link">New York, NY 10013</span>
+            <a href="tel:+12125551234" class="footer__link">+1 (212) 555-1234</a>
+            <a href="mailto:hello@ember.com" class="footer__link">hello@ember.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 EMBER Restaurant. All rights reserved.</p>
+        <p>Crafted with 🔥 and passion</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

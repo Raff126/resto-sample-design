@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — EMBER Restaurant</title>
+  <meta name="description" content="Explore EMBER's menu of flame-kissed, wood-fired dishes. From premium steaks to delicate desserts, every dish is crafted over open flame.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🔥</text></svg>">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="page-loader">
+    <div class="page-loader__logo">EMBER</div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+            <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+          </svg>
+        </span>
+        EMBER
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link navbar__link--active">Menu</a>
+        <a href="about.html" class="navbar__link">About</a>
+        <a href="reservation.html" class="navbar__link">Reservations</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a href="reservation.html" class="btn btn--primary navbar__cta">Book a Table</a>
+      </div>
+      <div class="navbar__toggle" id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero" id="menu-hero">
+    <div class="page-hero__glow"></div>
+    <div class="container">
+      <p class="label reveal">The Menu</p>
+      <h1 class="page-hero__title reveal">Our Menu</h1>
+      <p class="page-hero__subtitle reveal">Fire-crafted dishes, seasonally inspired</p>
+    </div>
+  </section>
+
+  <!-- ========== MENU SECTION ========== -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+
+      <!-- Tabs -->
+      <div class="menu-tabs reveal" id="menu-tabs">
+        <button class="menu-tab active" data-category="starters">Starters</button>
+        <button class="menu-tab" data-category="mains">Main Courses</button>
+        <button class="menu-tab" data-category="grill">From the Grill</button>
+        <button class="menu-tab" data-category="desserts">Desserts</button>
+        <button class="menu-tab" data-category="drinks">Drinks</button>
+      </div>
+
+      <!-- ===== STARTERS ===== -->
+      <div class="menu-category active reveal" data-category="starters" id="menu-starters">
+        <div class="menu-item" id="item-scallops">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Flame-Seared Hokkaido Scallops</h3>
+            <p class="menu-item__desc">Charcoal-kissed scallops, citrus beurre blanc, oscietra caviar, microgreens</p>
+          </div>
+          <span class="menu-item__price">$42</span>
+        </div>
+
+        <div class="menu-item" id="item-tartare">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Wagyu Beef Tartare</h3>
+            <p class="menu-item__desc">Hand-cut A5 wagyu, smoked egg yolk, black truffle, toasted brioche</p>
+          </div>
+          <span class="menu-item__price">$38</span>
+        </div>
+
+        <div class="menu-item" id="item-octopus">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Charred Octopus</h3>
+            <p class="menu-item__desc">Spanish octopus, wood-fire roasted, nduja, fingerling potatoes, salsa verde</p>
+          </div>
+          <span class="menu-item__price">$36</span>
+        </div>
+
+        <div class="menu-item" id="item-burrata">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Smoked Burrata</h3>
+            <p class="menu-item__desc">Applewood-smoked burrata, heirloom tomatoes, aged balsamic, basil oil</p>
+          </div>
+          <span class="menu-item__price">$28</span>
+        </div>
+
+        <div class="menu-item" id="item-foiegras">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Torchon of Foie Gras</h3>
+            <p class="menu-item__desc">Seared foie gras, fig compote, toasted hazelnuts, Sauternes reduction</p>
+          </div>
+          <span class="menu-item__price">$46</span>
+        </div>
+      </div>
+
+      <!-- ===== MAIN COURSES ===== -->
+      <div class="menu-category" data-category="mains" id="menu-mains">
+        <div class="menu-item" id="item-duck">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Ember-Roasted Duck Breast</h3>
+            <p class="menu-item__desc">Cherry wood-roasted duck, beetroot purée, port wine jus, seasonal greens</p>
+          </div>
+          <span class="menu-item__price">$56</span>
+        </div>
+
+        <div class="menu-item" id="item-lobster">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Whole Roasted Lobster</h3>
+            <p class="menu-item__desc">Maine lobster roasted over oak, drawn butter, charred corn, tarragon</p>
+          </div>
+          <span class="menu-item__price">$78</span>
+        </div>
+
+        <div class="menu-item" id="item-lamb">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Slow-Cooked Lamb Shoulder</h3>
+            <p class="menu-item__desc">12-hour lamb, harissa glaze, roasted root vegetables, pomegranate yogurt</p>
+          </div>
+          <span class="menu-item__price">$62</span>
+        </div>
+
+        <div class="menu-item" id="item-seabass">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Wild Sea Bass en Papillote</h3>
+            <p class="menu-item__desc">Chilean sea bass, fennel, Provençal vegetables, saffron broth</p>
+          </div>
+          <span class="menu-item__price">$54</span>
+        </div>
+
+        <div class="menu-item" id="item-risotto">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Black Truffle Risotto</h3>
+            <p class="menu-item__desc">Carnaroli rice, Périgord truffle, aged Parmigiano, truffle butter</p>
+          </div>
+          <span class="menu-item__price">$48</span>
+        </div>
+      </div>
+
+      <!-- ===== FROM THE GRILL ===== -->
+      <div class="menu-category" data-category="grill" id="menu-grill">
+        <div class="menu-item" id="item-wagyu-ribeye">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">A5 Japanese Wagyu Ribeye</h3>
+            <p class="menu-item__desc">16oz Miyazaki wagyu, bone marrow butter, smoked sea salt, wasabi cream</p>
+          </div>
+          <span class="menu-item__price">$128</span>
+        </div>
+
+        <div class="menu-item" id="item-tomahawk">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Tomahawk Steak for Two</h3>
+            <p class="menu-item__desc">40oz dry-aged prime tomahawk, béarnaise, roasted garlic, bone marrow</p>
+          </div>
+          <span class="menu-item__price">$175</span>
+        </div>
+
+        <div class="menu-item" id="item-filet">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Filet Mignon</h3>
+            <p class="menu-item__desc">8oz center-cut tenderloin, peppercorn crust, truffle jus, gratin dauphinois</p>
+          </div>
+          <span class="menu-item__price">$72</span>
+        </div>
+
+        <div class="menu-item" id="item-rack-lamb">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Herb-Crusted Rack of Lamb</h3>
+            <p class="menu-item__desc">New Zealand lamb, rosemary-garlic crust, mint chimichurri, roasted vegetables</p>
+          </div>
+          <span class="menu-item__price">$68</span>
+        </div>
+
+        <div class="menu-item" id="item-veal-chop">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Veal Chop Milanese</h3>
+            <p class="menu-item__desc">14oz bone-in veal, Parmesan crust, arugula, cherry tomatoes, lemon</p>
+          </div>
+          <span class="menu-item__price">$64</span>
+        </div>
+      </div>
+
+      <!-- ===== DESSERTS ===== -->
+      <div class="menu-category" data-category="desserts" id="menu-desserts">
+        <div class="menu-item" id="item-choco-sphere">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Ember Chocolate Sphere</h3>
+            <p class="menu-item__desc">Valrhona 70% dark chocolate, salted caramel center, gold leaf, smoked vanilla ice cream</p>
+          </div>
+          <span class="menu-item__price">$28</span>
+        </div>
+
+        <div class="menu-item" id="item-creme-brulee">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Torched Crème Brûlée</h3>
+            <p class="menu-item__desc">Madagascar vanilla bean, caramelized sugar crust, seasonal berries</p>
+          </div>
+          <span class="menu-item__price">$22</span>
+        </div>
+
+        <div class="menu-item" id="item-souffle">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Grand Marnier Soufflé</h3>
+            <p class="menu-item__desc">Twice-risen soufflé, orange blossom crème anglaise, candied zest</p>
+          </div>
+          <span class="menu-item__price">$26</span>
+        </div>
+
+        <div class="menu-item" id="item-tiramisu">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Smoked Tiramisu</h3>
+            <p class="menu-item__desc">Espresso-soaked ladyfingers, applewood-smoked mascarpone, cocoa dust</p>
+          </div>
+          <span class="menu-item__price">$24</span>
+        </div>
+      </div>
+
+      <!-- ===== DRINKS ===== -->
+      <div class="menu-category" data-category="drinks" id="menu-drinks">
+        <div class="menu-item" id="item-old-fashioned">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Smoked Old Fashioned</h3>
+            <p class="menu-item__desc">Woodford Reserve bourbon, hickory smoke, demerara, Angostura bitters, flamed orange peel</p>
+          </div>
+          <span class="menu-item__price">$22</span>
+        </div>
+
+        <div class="menu-item" id="item-ember-negroni">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Ember Negroni</h3>
+            <p class="menu-item__desc">Charcoal-infused gin, Campari, sweet vermouth, torched rosemary</p>
+          </div>
+          <span class="menu-item__price">$20</span>
+        </div>
+
+        <div class="menu-item" id="item-fire-marg">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Fire Margarita</h3>
+            <p class="menu-item__desc">Mezcal, charred jalapeño, fresh lime, agave nectar, smoked chili salt rim</p>
+          </div>
+          <span class="menu-item__price">$19</span>
+        </div>
+
+        <div class="menu-item" id="item-wine">
+          <div class="menu-item__info">
+            <h3 class="menu-item__name">Curated Wine Selection</h3>
+            <p class="menu-item__desc">Over 300 labels from renowned regions. Ask our sommelier for pairing recommendations</p>
+          </div>
+          <span class="menu-item__price">from $16</span>
+        </div>
+      </div>
+
+      <!-- ===== CHEF'S SPECIAL ===== -->
+      <div class="chef-special reveal" id="chef-special">
+        <div class="chef-special__image">
+          <img src="images/gallery-plating.png" alt="Chef's Special Tasting Menu">
+        </div>
+        <div class="chef-special__content">
+          <p class="label">Chef's Recommendation</p>
+          <h3>The Ember Tasting Experience</h3>
+          <p>A curated seven-course journey through fire and flavor. Each course is thoughtfully paired with wines from our cellar. Available for the entire table only.</p>
+          <p style="font-size: var(--text-sm); color: var(--text-muted); margin-top: var(--space-md);">
+            Includes amuse-bouche, five courses, palate cleanser, and dessert with paired wines. Allow approximately 3 hours for the full experience.
+          </p>
+          <div style="margin-top: var(--space-xl);">
+            <span class="chef-special__price">$225 per person</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section" id="cta">
+    <div class="container cta-section__content reveal">
+      <p class="label" style="margin-bottom: var(--space-md);">Experience the Menu</p>
+      <h2>Ready to <span class="text-gradient">Dine?</span></h2>
+      <p class="subtitle" style="max-width: 500px; margin: 0 auto;">
+        Reserve your table and let us take you on a culinary journey
+      </p>
+      <div style="margin-top: var(--space-2xl);">
+        <a href="reservation.html" class="btn btn--primary">Make a Reservation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">
+            <span class="navbar__logo-icon">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+                <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+              </svg>
+            </span>
+            EMBER
+          </a>
+          <p>Contemporary flame-kissed cuisine in an intimate, luxurious setting.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">FB</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Navigate</h4>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Home</a>
+            <a href="menu.html" class="footer__link">Menu</a>
+            <a href="about.html" class="footer__link">Our Story</a>
+            <a href="reservation.html" class="footer__link">Reservations</a>
+            <a href="contact.html" class="footer__link">Contact</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Hours</h4>
+          <div class="footer__links">
+            <span class="footer__link">Mon – Fri: 5PM – 11PM</span>
+            <span class="footer__link">Saturday: 4PM – 12AM</span>
+            <span class="footer__link">Sunday: 4PM – 10PM</span>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <span class="footer__link">42 Hearthstone Lane</span>
+            <span class="footer__link">New York, NY 10013</span>
+            <a href="tel:+12125551234" class="footer__link">+1 (212) 555-1234</a>
+            <a href="mailto:hello@ember.com" class="footer__link">hello@ember.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 EMBER Restaurant. All rights reserved.</p>
+        <p>Crafted with 🔥 and passion</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story — EMBER Restaurant</title>
+  <meta name="description" content="Discover the story behind EMBER. Meet Chef Haruki and learn about our philosophy of cooking with fire, passion, and the finest ingredients.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🔥</text></svg>">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="page-loader">
+    <div class="page-loader__logo">EMBER</div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+            <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+          </svg>
+        </span>
+        EMBER
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="about.html" class="navbar__link navbar__link--active">About</a>
+        <a href="reservation.html" class="navbar__link">Reservations</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a href="reservation.html" class="btn btn--primary navbar__cta">Book a Table</a>
+      </div>
+      <div class="navbar__toggle" id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero" id="about-hero">
+    <div class="page-hero__glow"></div>
+    <div class="container">
+      <p class="label reveal">Est. 2011</p>
+      <h1 class="page-hero__title reveal">Our Story</h1>
+      <p class="page-hero__subtitle reveal">A flame that has burned bright for over a decade</p>
+    </div>
+  </section>
+
+  <!-- ========== STORY SECTION ========== -->
+  <section class="section story-section" id="story">
+    <div class="container">
+      <div class="story__grid">
+        <div class="story__content reveal reveal--left">
+          <p class="label">The Beginning</p>
+          <h2>From a Single <span class="text-gradient">Spark</span></h2>
+          <p>
+            EMBER was born in 2011 from a simple conviction: that fire is not just a cooking method — it's the oldest form of culinary art. Our founder, Chef Haruki Tanaka, spent five years traveling the world studying the ancient traditions of open-fire cooking.
+          </p>
+          <p>
+            From the asados of Argentina to the yakitori masters of Tokyo, from Tuscan wood-fired ovens to the tandoors of Northern India — each tradition taught him something new about the transformative power of flame.
+          </p>
+          <p>
+            When he returned to New York, he built EMBER around a centerpiece that would become legendary: a custom 12-foot hearth, hand-built by artisans from Carrara, Italy, fueled by carefully selected hardwoods that impart their unique character to every dish.
+          </p>
+        </div>
+        <div class="story__image reveal reveal--right">
+          <img src="images/restaurant-interior.png" alt="EMBER restaurant interior with the iconic hearth">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CHEF SECTION ========== -->
+  <section class="section chef-section" id="chef">
+    <div class="container">
+      <div class="chef__grid">
+        <div class="chef__image reveal reveal--left">
+          <img src="images/chef-portrait.png" alt="Chef Haruki Tanaka">
+        </div>
+        <div class="chef__content reveal reveal--right">
+          <p class="label">Head Chef</p>
+          <h2>Chef Haruki <span class="text-gradient">Tanaka</span></h2>
+          <p>
+            With three Michelin stars and over two decades of culinary experience, Chef Haruki is recognized as one of the world's leading practitioners of live-fire cuisine. His philosophy is rooted in respect — for the ingredient, the flame, and the diner.
+          </p>
+          <p>
+            Trained at Le Cordon Bleu in Paris and mentored under Francis Mallmann in Patagonia, Haruki brings a unique fusion of French technique and primal fire mastery to every plate.
+          </p>
+          <blockquote class="chef__quote">
+            "Fire strips away pretense. It reveals the true character of an ingredient. My job is simply to listen to the flame and guide it."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AWARDS ========== -->
+  <section class="section awards-section" id="awards">
+    <div class="container">
+      <div class="featured__header reveal">
+        <p class="label">Recognition</p>
+        <h2>Awards & Accolades</h2>
+        <p class="subtitle">A testament to our team's dedication</p>
+      </div>
+
+      <div class="awards__grid">
+        <div class="award-card reveal reveal-delay-1" id="award-michelin">
+          <div class="award-card__icon">⭐</div>
+          <h4 class="award-card__title">3 Michelin Stars</h4>
+          <p class="award-card__subtitle">Awarded 2018, maintained since</p>
+        </div>
+        <div class="award-card reveal reveal-delay-2" id="award-james-beard">
+          <div class="award-card__icon">🏆</div>
+          <h4 class="award-card__title">James Beard Award</h4>
+          <p class="award-card__subtitle">Best Chef, 2020</p>
+        </div>
+        <div class="award-card reveal reveal-delay-3" id="award-worlds-best">
+          <div class="award-card__icon">🌍</div>
+          <h4 class="award-card__title">World's 50 Best</h4>
+          <p class="award-card__subtitle">#12, 2025 Ranking</p>
+        </div>
+        <div class="award-card reveal reveal-delay-4" id="award-wine">
+          <div class="award-card__icon">🍷</div>
+          <h4 class="award-card__title">Grand Award</h4>
+          <p class="award-card__subtitle">Wine Spectator, 2023</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="featured__header reveal">
+        <p class="label">Gallery</p>
+        <h2>A Glimpse Inside</h2>
+        <p class="subtitle">The atmosphere, the craft, the experience</p>
+      </div>
+
+      <div class="gallery__grid gallery__grid--equal reveal">
+        <div class="gallery__item" id="gallery-1">
+          <img src="images/restaurant-interior.png" alt="EMBER dining room" loading="lazy">
+        </div>
+        <div class="gallery__item" id="gallery-2">
+          <img src="images/gallery-plating.png" alt="Chef plating a dish" loading="lazy">
+        </div>
+        <div class="gallery__item" id="gallery-3">
+          <img src="images/hero-dish.png" alt="Wagyu steak close-up" loading="lazy">
+        </div>
+        <div class="gallery__item" id="gallery-4">
+          <img src="images/gallery-fire.png" alt="The wood-fire grill" loading="lazy">
+        </div>
+        <div class="gallery__item" id="gallery-5">
+          <img src="images/dessert-dish.png" alt="Chocolate sphere dessert" loading="lazy">
+        </div>
+        <div class="gallery__item" id="gallery-6">
+          <img src="images/featured-dishes.png" alt="Appetizer selection" loading="lazy">
+        </div>
+        <div class="gallery__item" id="gallery-7">
+          <img src="images/gallery-wine.png" alt="Sommelier pouring wine" loading="lazy">
+        </div>
+        <div class="gallery__item" id="gallery-8">
+          <img src="images/gallery-table.png" alt="Intimate table setting" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section" id="cta">
+    <div class="container cta-section__content reveal">
+      <p class="label" style="margin-bottom: var(--space-md);">Join Us</p>
+      <h2>Experience <span class="text-gradient">EMBER</span></h2>
+      <p class="subtitle" style="max-width: 500px; margin: 0 auto;">
+        Let us welcome you to our table
+      </p>
+      <div style="margin-top: var(--space-2xl);">
+        <a href="reservation.html" class="btn btn--primary">Reserve Your Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">
+            <span class="navbar__logo-icon">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+                <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+              </svg>
+            </span>
+            EMBER
+          </a>
+          <p>Contemporary flame-kissed cuisine in an intimate, luxurious setting.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">FB</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Navigate</h4>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Home</a>
+            <a href="menu.html" class="footer__link">Menu</a>
+            <a href="about.html" class="footer__link">Our Story</a>
+            <a href="reservation.html" class="footer__link">Reservations</a>
+            <a href="contact.html" class="footer__link">Contact</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Hours</h4>
+          <div class="footer__links">
+            <span class="footer__link">Mon – Fri: 5PM – 11PM</span>
+            <span class="footer__link">Saturday: 4PM – 12AM</span>
+            <span class="footer__link">Sunday: 4PM – 10PM</span>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <span class="footer__link">42 Hearthstone Lane</span>
+            <span class="footer__link">New York, NY 10013</span>
+            <a href="tel:+12125551234" class="footer__link">+1 (212) 555-1234</a>
+            <a href="mailto:hello@ember.com" class="footer__link">hello@ember.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 EMBER Restaurant. All rights reserved.</p>
+        <p>Crafted with 🔥 and passion</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

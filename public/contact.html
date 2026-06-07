@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — EMBER Restaurant</title>
+  <meta name="description" content="Get in touch with EMBER restaurant. Find our address, phone number, opening hours, and reach out to our team.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🔥</text></svg>">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="page-loader">
+    <div class="page-loader__logo">EMBER</div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+            <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+          </svg>
+        </span>
+        EMBER
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="about.html" class="navbar__link">About</a>
+        <a href="reservation.html" class="navbar__link">Reservations</a>
+        <a href="contact.html" class="navbar__link navbar__link--active">Contact</a>
+        <a href="reservation.html" class="btn btn--primary navbar__cta">Book a Table</a>
+      </div>
+      <div class="navbar__toggle" id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero" id="contact-hero">
+    <div class="page-hero__glow"></div>
+    <div class="container">
+      <p class="label reveal">Get in Touch</p>
+      <h1 class="page-hero__title reveal">Contact Us</h1>
+      <p class="page-hero__subtitle reveal">We'd love to hear from you</p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+
+        <!-- Opening Hours -->
+        <div class="reveal reveal--left">
+          <h3 style="font-size: var(--text-2xl); margin-bottom: var(--space-sm);">Opening Hours</h3>
+          <p style="margin-bottom: var(--space-lg);">We welcome guests for dinner service throughout the week.</p>
+
+          <div class="hours-table" id="hours-table">
+            <div class="hours-row">
+              <span class="hours-row__day">Monday</span>
+              <span class="hours-row__time">5:00 PM — 11:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-row__day">Tuesday</span>
+              <span class="hours-row__time">5:00 PM — 11:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-row__day">Wednesday</span>
+              <span class="hours-row__time">5:00 PM — 11:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-row__day">Thursday</span>
+              <span class="hours-row__time">5:00 PM — 11:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-row__day">Friday</span>
+              <span class="hours-row__time">5:00 PM — 11:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-row__day">Saturday</span>
+              <span class="hours-row__time">4:00 PM — 12:00 AM</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-row__day">Sunday</span>
+              <span class="hours-row__time">4:00 PM — 10:00 PM</span>
+            </div>
+          </div>
+
+          <div style="margin-top: var(--space-2xl); padding: var(--space-xl); background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg);">
+            <h5 style="font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-ember); margin-bottom: var(--space-sm);">Private Events</h5>
+            <p style="font-size: var(--text-sm); color: var(--text-secondary); line-height: 1.7;">
+              EMBER's private dining room accommodates up to 24 guests for intimate celebrations, corporate events, and special occasions. Contact our events team for custom menus and availability.
+            </p>
+            <a href="mailto:events@ember.com" class="btn btn--ghost" style="margin-top: var(--space-md);">
+              events@ember.com <span class="btn__arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="reveal reveal--right">
+          <h3 style="font-size: var(--text-2xl); margin-bottom: var(--space-sm);">Reach Out</h3>
+          <p style="margin-bottom: var(--space-2xl);">Whether you have a question, feedback, or want to plan something special — we're here.</p>
+
+          <div class="contact-details">
+            <div class="contact-item" id="contact-address">
+              <div class="contact-item__icon">📍</div>
+              <div class="contact-item__text">
+                <h5>Address</h5>
+                <p>42 Hearthstone Lane<br>New York, NY 10013<br>United States</p>
+              </div>
+            </div>
+
+            <div class="contact-item" id="contact-phone">
+              <div class="contact-item__icon">📞</div>
+              <div class="contact-item__text">
+                <h5>Reservations</h5>
+                <a href="tel:+12125551234">+1 (212) 555-1234</a>
+                <p style="font-size: var(--text-sm); color: var(--text-muted);">Available during service hours</p>
+              </div>
+            </div>
+
+            <div class="contact-item" id="contact-email">
+              <div class="contact-item__icon">📧</div>
+              <div class="contact-item__text">
+                <h5>General Inquiries</h5>
+                <a href="mailto:hello@ember.com">hello@ember.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item" id="contact-press">
+              <div class="contact-item__icon">📰</div>
+              <div class="contact-item__text">
+                <h5>Press & Media</h5>
+                <a href="mailto:press@ember.com">press@ember.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item" id="contact-careers">
+              <div class="contact-item__icon">👤</div>
+              <div class="contact-item__text">
+                <h5>Careers</h5>
+                <a href="mailto:careers@ember.com">careers@ember.com</a>
+                <p style="font-size: var(--text-sm); color: var(--text-muted);">We're always looking for passionate talent</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div style="margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: 1px solid var(--border-color);">
+            <h5 style="font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: var(--space-lg);">Follow Us</h5>
+            <div class="footer__social">
+              <a href="#" class="footer__social-link" aria-label="Instagram" style="width: 48px; height: 48px;">IG</a>
+              <a href="#" class="footer__social-link" aria-label="Facebook" style="width: 48px; height: 48px;">FB</a>
+              <a href="#" class="footer__social-link" aria-label="Twitter" style="width: 48px; height: 48px;">TW</a>
+              <a href="#" class="footer__social-link" aria-label="TripAdvisor" style="width: 48px; height: 48px;">TA</a>
+              <a href="#" class="footer__social-link" aria-label="LinkedIn" style="width: 48px; height: 48px;">LI</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAP-LIKE SECTION ========== -->
+  <section class="section" style="background: var(--bg-surface); padding: var(--space-3xl) 0;">
+    <div class="container reveal">
+      <div style="background: var(--bg-elevated); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: var(--space-3xl); text-align: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(232,101,43,0.04) 0%, transparent 70%); pointer-events: none;"></div>
+        <div style="position: relative; z-index: 1;">
+          <p class="label" style="margin-bottom: var(--space-md);">Find Us</p>
+          <h2 style="font-size: var(--text-3xl); margin-bottom: var(--space-md);">42 Hearthstone Lane, NYC</h2>
+          <p class="subtitle" style="margin-bottom: var(--space-xl);">Located in the heart of Tribeca</p>
+          <div style="display: flex; justify-content: center; gap: var(--space-lg); flex-wrap: wrap;">
+            <div style="text-align: center;">
+              <div style="font-size: var(--text-3xl); margin-bottom: var(--space-sm);">🚇</div>
+              <p style="font-size: var(--text-sm); color: var(--text-secondary);">Franklin St. Station<br><span style="color: var(--text-muted);">2 min walk</span></p>
+            </div>
+            <div style="text-align: center;">
+              <div style="font-size: var(--text-3xl); margin-bottom: var(--space-sm);">🅿️</div>
+              <p style="font-size: var(--text-sm); color: var(--text-secondary);">Valet Parking<br><span style="color: var(--text-muted);">Available nightly</span></p>
+            </div>
+            <div style="text-align: center;">
+              <div style="font-size: var(--text-3xl); margin-bottom: var(--space-sm);">🚕</div>
+              <p style="font-size: var(--text-sm); color: var(--text-secondary);">Taxi & Rideshare<br><span style="color: var(--text-muted);">Drop-off at entrance</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section" id="cta">
+    <div class="container cta-section__content reveal">
+      <p class="label" style="margin-bottom: var(--space-md);">Ready?</p>
+      <h2>Book Your <span class="text-gradient">Table</span></h2>
+      <p class="subtitle" style="max-width: 500px; margin: 0 auto;">
+        The fire is waiting for you
+      </p>
+      <div style="margin-top: var(--space-2xl);">
+        <a href="reservation.html" class="btn btn--primary">Make a Reservation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">
+            <span class="navbar__logo-icon">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+                <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+              </svg>
+            </span>
+            EMBER
+          </a>
+          <p>Contemporary flame-kissed cuisine in an intimate, luxurious setting.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">FB</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Navigate</h4>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Home</a>
+            <a href="menu.html" class="footer__link">Menu</a>
+            <a href="about.html" class="footer__link">Our Story</a>
+            <a href="reservation.html" class="footer__link">Reservations</a>
+            <a href="contact.html" class="footer__link">Contact</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Hours</h4>
+          <div class="footer__links">
+            <span class="footer__link">Mon – Fri: 5PM – 11PM</span>
+            <span class="footer__link">Saturday: 4PM – 12AM</span>
+            <span class="footer__link">Sunday: 4PM – 10PM</span>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <span class="footer__link">42 Hearthstone Lane</span>
+            <span class="footer__link">New York, NY 10013</span>
+            <a href="tel:+12125551234" class="footer__link">+1 (212) 555-1234</a>
+            <a href="mailto:hello@ember.com" class="footer__link">hello@ember.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 EMBER Restaurant. All rights reserved.</p>
+        <p>Crafted with 🔥 and passion</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

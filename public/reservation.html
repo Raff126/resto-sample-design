@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations — EMBER Restaurant</title>
+  <meta name="description" content="Reserve your table at EMBER. Book an unforgettable dining experience of flame-kissed cuisine in our intimate setting.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🔥</text></svg>">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="page-loader">
+    <div class="page-loader__logo">EMBER</div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+            <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+          </svg>
+        </span>
+        EMBER
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="about.html" class="navbar__link">About</a>
+        <a href="reservation.html" class="navbar__link navbar__link--active">Reservations</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a href="reservation.html" class="btn btn--primary navbar__cta">Book a Table</a>
+      </div>
+      <div class="navbar__toggle" id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero" id="reservation-hero">
+    <div class="page-hero__glow"></div>
+    <div class="container">
+      <p class="label reveal">Reserve</p>
+      <h1 class="page-hero__title reveal">Book a Table</h1>
+      <p class="page-hero__subtitle reveal">Secure your seat for an unforgettable evening</p>
+    </div>
+  </section>
+
+  <!-- ========== RESERVATION FORM ========== -->
+  <section class="section reservation-section" id="reservation">
+    <div class="container">
+      <div class="reservation__grid">
+        <!-- Form -->
+        <div class="reveal reveal--left">
+          <h3 style="font-size: var(--text-2xl); margin-bottom: var(--space-sm);">Make a Reservation</h3>
+          <p style="margin-bottom: var(--space-2xl);">Fill in the details below and our team will confirm your booking within 24 hours.</p>
+
+          <form id="reservation-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" class="form-input" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" class="form-input" placeholder="Doe" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" class="form-input" placeholder="+1 (212) 555-1234" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" class="form-input" required>
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time</label>
+                <select id="time" class="form-input" required>
+                  <option value="">Select a time</option>
+                  <option value="17:00">5:00 PM</option>
+                  <option value="17:30">5:30 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="18:30">6:30 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                  <option value="19:30">7:30 PM</option>
+                  <option value="20:00">8:00 PM</option>
+                  <option value="20:30">8:30 PM</option>
+                  <option value="21:00">9:00 PM</option>
+                  <option value="21:30">9:30 PM</option>
+                  <option value="22:00">10:00 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" class="form-input" required>
+                <option value="">Select party size</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7-8">7-8 Guests</option>
+                <option value="9+">9+ Guests (Private Dining)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="occasion">Occasion (Optional)</label>
+              <select id="occasion" class="form-input">
+                <option value="">Select an occasion</option>
+                <option value="birthday">Birthday</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="business">Business Dinner</option>
+                <option value="celebration">Celebration</option>
+                <option value="date-night">Date Night</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="requests">Special Requests</label>
+              <textarea id="requests" class="form-input" placeholder="Dietary restrictions, seating preferences, allergies..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary" style="width: 100%; margin-top: var(--space-md);" id="submit-reservation">
+              Request Reservation
+            </button>
+          </form>
+        </div>
+
+        <!-- Info Sidebar -->
+        <div class="reveal reveal--right">
+          <div class="reservation__info">
+            <h3>Visit Information</h3>
+
+            <div class="info-item">
+              <div class="info-item__icon">📍</div>
+              <div class="info-item__text">
+                <h5>Address</h5>
+                <p>42 Hearthstone Lane<br>New York, NY 10013</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon">📞</div>
+              <div class="info-item__text">
+                <h5>Phone</h5>
+                <p>+1 (212) 555-1234</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon">📧</div>
+              <div class="info-item__text">
+                <h5>Email</h5>
+                <p>reservations@ember.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-item__icon">🕐</div>
+              <div class="info-item__text">
+                <h5>Dinner Service</h5>
+                <p>Mon – Fri: 5:00 PM – 11:00 PM<br>Sat: 4:00 PM – 12:00 AM<br>Sun: 4:00 PM – 10:00 PM</p>
+              </div>
+            </div>
+
+            <div style="padding-top: var(--space-xl); border-top: 1px solid var(--border-color); margin-top: var(--space-md);">
+              <h5 style="font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; margin-bottom: var(--space-sm);">Important Notes</h5>
+              <ul style="font-size: var(--text-sm); color: var(--text-muted); line-height: 1.8;">
+                <li style="margin-bottom: var(--space-xs);">• Reservations confirmed within 24 hours</li>
+                <li style="margin-bottom: var(--space-xs);">• Smart casual dress code</li>
+                <li style="margin-bottom: var(--space-xs);">• 15-minute grace period for late arrivals</li>
+                <li style="margin-bottom: var(--space-xs);">• Groups of 9+ require private dining</li>
+                <li>• Cancellations require 24-hour notice</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">
+            <span class="navbar__logo-icon">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 2C16 2 8 10 8 18C8 22.4183 11.5817 26 16 26C20.4183 26 24 22.4183 24 18C24 10 16 2 16 2Z" fill="#E8652B" opacity="0.8"/>
+                <path d="M16 10C16 10 12 15 12 19C12 21.2091 13.7909 23 16 23C18.2091 23 20 21.2091 20 19C20 15 16 10 16 10Z" fill="#C9A84C" opacity="0.9"/>
+              </svg>
+            </span>
+            EMBER
+          </a>
+          <p>Contemporary flame-kissed cuisine in an intimate, luxurious setting.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">FB</a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Navigate</h4>
+          <div class="footer__links">
+            <a href="index.html" class="footer__link">Home</a>
+            <a href="menu.html" class="footer__link">Menu</a>
+            <a href="about.html" class="footer__link">Our Story</a>
+            <a href="reservation.html" class="footer__link">Reservations</a>
+            <a href="contact.html" class="footer__link">Contact</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Hours</h4>
+          <div class="footer__links">
+            <span class="footer__link">Mon – Fri: 5PM – 11PM</span>
+            <span class="footer__link">Saturday: 4PM – 12AM</span>
+            <span class="footer__link">Sunday: 4PM – 10PM</span>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__links">
+            <span class="footer__link">42 Hearthstone Lane</span>
+            <span class="footer__link">New York, NY 10013</span>
+            <a href="tel:+12125551234" class="footer__link">+1 (212) 555-1234</a>
+            <a href="mailto:hello@ember.com" class="footer__link">hello@ember.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 EMBER Restaurant. All rights reserved.</p>
+        <p>Crafted with 🔥 and passion</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
